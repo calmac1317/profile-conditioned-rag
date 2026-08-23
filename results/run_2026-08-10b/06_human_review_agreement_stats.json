@@ -1,0 +1,42 @@
+{
+  "spearman_clarity_vs_readability_fit": {
+    "rho": -0.4269773232762213,
+    "p_value": 0.0027613087693108855,
+    "n": 47
+  },
+  "spearman_accuracy_vs_faithfulness": {
+    "rho": 0.12709816997808007,
+    "p_value": 0.38932102330607943,
+    "n": 48
+  },
+  "raw_agreement": {
+    "percent_agreement": 0.23404255319148937,
+    "both_acceptable": 10,
+    "both_unacceptable": 1,
+    "human_only_acceptable": 36,
+    "automated_only_acceptable": 0,
+    "n": 47
+  },
+  "cohens_kappa_acceptability": {
+    "kappa": 0.011682242990654013,
+    "n": 47,
+    "human_acceptable_threshold": 6,
+    "faithfulness_acceptable_threshold": 0.7,
+    "human_acceptable_rate": 0.9787234042553191,
+    "automated_acceptable_rate": 0.2127659574468085
+  },
+  "descriptives_medical_accuracy_score": {
+    "mean": 8.145833333333334,
+    "sd": 0.5830799855110327,
+    "min": 6.0,
+    "max": 9.0,
+    "n": 48
+  },
+  "descriptives_clarity_score": {
+    "mean": 7.583333333333333,
+    "sd": 0.9186792863702073,
+    "min": 5.0,
+    "max": 9.0,
+    "n": 48
+  }
+}

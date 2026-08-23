@@ -1,0 +1,5 @@
+Figure S1. Knowledge base construction. The MedQuAD corpus is de-duplicated, matched to the four study conditions, gated for answer quality and source-document diversity, chunked and scored for Flesch-Kincaid grade level, then embedded into a FAISS index. Each indexed vector carries the grade level of its own passage, which is what the readability-aware reranker ranks on.
+
+Figure S2. Prompt construction across configurations. The grounding instruction and 150-200 word band are held constant in every configuration so that a readability difference cannot instead be a groundedness or length difference. The literacy instruction is the only text that varies, and is added only when prompt conditioning is enabled.
+
+Figure S3. Worked example (item 48, hepatitis, low health literacy). The same question and the same retrieved passages produce markedly different output under the neutral and persona-conditioned system prompts, with no change to retrieval.

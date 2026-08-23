@@ -1,0 +1,39 @@
+/Users/calummacdonald/RAG_local/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Selecting items (cap 3 QA pairs/source document):
+  chronic kidney disease   20 items spanning 13 source documents (pool: 37 items / 21 documents)
+  type 2 diabetes          20 items spanning 13 source documents (pool: 32 items / 16 documents)
+  hypothyroidism           20 items spanning 8 source documents (pool: 21 items / 8 documents)
+  hepatitis                20 items spanning 10 source documents (pool: 29 items / 12 documents)
+Full run: 80 (persona, item) pairs x 4 configs = 320 generations.
+Rough cost estimate for 320 generations (+ RAGAS calls): ~$0.39
+Building 4 pipelines (one per config)...
+  20/320 succeeded so far, 0 failed this run (2164s elapsed)
+  40/320 succeeded so far, 0 failed this run (2651s elapsed)
+  60/320 succeeded so far, 0 failed this run (3245s elapsed)
+  80/320 succeeded so far, 0 failed this run (3802s elapsed)
+  100/320 succeeded so far, 0 failed this run (4297s elapsed)
+  120/320 succeeded so far, 0 failed this run (7633s elapsed)
+  140/320 succeeded so far, 0 failed this run (10198s elapsed)
+  160/320 succeeded so far, 0 failed this run (10542s elapsed)
+  180/320 succeeded so far, 0 failed this run (10907s elapsed)
+  200/320 succeeded so far, 0 failed this run (11277s elapsed)
+  220/320 succeeded so far, 0 failed this run (11740s elapsed)
+  240/320 succeeded so far, 0 failed this run (12110s elapsed)
+  260/320 succeeded so far, 0 failed this run (12492s elapsed)
+  280/320 succeeded so far, 0 failed this run (12849s elapsed)
+  300/320 succeeded so far, 0 failed this run (13223s elapsed)
+  320/320 succeeded so far, 0 failed this run (13545s elapsed)
+
+Done. 320/320 rows in /Users/calummacdonald/RAG_local/results/run_2026-08-10b/03_full_results.csv (0 failures logged this run to /Users/calummacdonald/RAG_local/results/run_2026-08-10b/03_full_run_errors.log).
+
+==============================================================================
+M1 SANITY CHECK: median retrieved FKGL by config x literacy
+(expect ~3-4 grade separation for C2/C4, near-zero for C1/C3)
+==============================================================================
+health_literacy     high    low
+config                         
+C1_naive           10.97  10.56
+C2_retrieval_only  11.36   8.72
+C3_prompt_only     10.97  10.56
+C4_combined        11.36   8.72

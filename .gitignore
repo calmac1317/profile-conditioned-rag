@@ -1,0 +1,23 @@
+# Never commit
+.env
+.env.local
+
+venv/
+.venv/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Big derived data — rebuild with scripts 00 and 01, see README
+data/MedQuAD/
+data/faiss_index/
+data/medquad_records.jsonl
+data/medquad_records_chunked.jsonl
+
+# Reviewer's raw per-item scores, held under participant consent
+data/study/reviewer_R1_scored_pass*.xlsx
+results/*/06_per_item_agreement.csv
+
+.DS_Store
+~$*

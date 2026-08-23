@@ -1,0 +1,15 @@
+### 3.7 Human Expert Validation
+
+To validate whether the automated readability and faithfulness metrics reflect clinically meaningful quality, a 48-item sample (15% of the 320 generated outputs) was drawn using multi-way stratified random sampling across 4 system configurations, two health-literacy levels, and 4 chronic conditions (seed=42 for reproducibility). Because the underlying design is a balanced 4x4x2 factorial, proportional allocation across the resulting 32 strata was carried out with the largest-remainder method, yielding 11-13 items per configuration, 24-24 per literacy level, and 9-15 per condition. A qualified clinical reviewer [insert reviewer credentials/specialty] scored each item on two 0-10 dimensions -- Medical_Accuracy_Score and Clarity_Score -- via a purpose-built Excel template that displayed the generated answer alongside its condition and system configuration label (reviewer was not blinded to configuration; see Limitations). Agreement between the reviewer's scores and the corresponding automated metrics (`readability_fit` for Clarity, `faithfulness` for Medical Accuracy) was assessed using Spearman's rank correlation and Cohen's kappa on a binarised acceptability threshold (>=6/10).
+
+---
+
+### 4.5 Agreement Statistics
+
+The expert reviewer scored 47 of the sampled items with complete data on both dimensions. Reviewer Medical Accuracy scores were high overall (M=8.15, SD=0.58, range 6-9), as were Clarity scores (M=7.58, SD=0.92, range 5-9). Clarity scores correlated with the automated `readability_fit` metric at rho=-0.43 (p=0.0028, n=47), a moderate negative correlation. Medical Accuracy scores correlated with the automated `faithfulness` metric at rho=0.13 (p=0.3893, n=48), a weak positive correlation. Binarising both the human and automated scores at an acceptability threshold of >=6/10 (human) and faithfulness>=0.7 plus target-grade hit (automated), Cohen's kappa between the two acceptability calls was kappa=0.01 (n=47), indicating slight agreement per Landis and Koch's (1977) benchmarks. Human-rated items were judged acceptable 97.9% of the time, versus 21.3% under the automated criterion.
+
+---
+
+### Limitations (Human Expert Validation)
+
+This validation rests on a single reviewer scoring 47 of 320 items (15% sampled), so no inter-rater reliability estimate is available and idiosyncratic scoring tendencies cannot be ruled out; a second independent reviewer would strengthen the claim. The reviewer was not blinded to system configuration, which risks expectation bias favouring the hypothesised-superior conditions. The acceptability threshold (>=6/10 for human scores, faithfulness>=0.7 for the automated proxy) was set a priori but is ultimately a judgement call, and the slight agreement (kappa=0.01) between human and automated acceptability calls shows the two criteria are not interchangeable even where the underlying correlations are moderate-to-weak. Generalising these findings to the full 320-item corpus therefore assumes the sampled items are representative and that reviewer judgement itself is a valid gold standard, neither of which is independently verified here.

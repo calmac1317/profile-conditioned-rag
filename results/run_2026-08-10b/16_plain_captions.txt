@@ -1,0 +1,9 @@
+Figure P1. How the knowledge base was built. Question-answer pairs from a library of NIH health information were narrowed to the four study conditions, with duplicates removed. Two further filters were applied: an answer had to be long enough to be usable, and no single source page could supply more than three questions. What survived was split into passages, each scored for how hard it is to read, and stored in a searchable index. Storing that reading level alongside every passage is what later allows the system to choose easier passages, not just relevant ones.
+
+Figure P2. The four systems compared. The study flips two switches independently: whether the search step prefers easier passages, and whether the writing instruction mentions the reader. Everything else stays the same, so any difference in the output can be traced to one switch or the other.
+
+Figure P3. How the instruction to the model differs. All four systems receive the same instruction to use only the supplied documents and to write 150 to 200 words. Two of them additionally receive a description of the reader. That shaded block is the only text that changes.
+
+Figure P4. The same question, answered two ways (item 48, hepatitis). Both systems retrieved the same source passages; only the instruction differed. Without being told who was reading, the system answered at a reading age well above the target; once told, it answered close to it.
+
+Figure P5. Proof the pipeline runs. Output from the automated test suite, the knowledge base build, and the full experimental run.

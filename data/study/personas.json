@@ -1,0 +1,642 @@
+[
+  {
+    "persona_id": "chronic_kidney_disease__low__none__00",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 45,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__none__01",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 55,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__none__02",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 52,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__none__03",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 55,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__none__04",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 48,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__one_or_more__00",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 59,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__one_or_more__01",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 70,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__one_or_more__02",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 66,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__one_or_more__03",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 64,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__low__one_or_more__04",
+    "condition": "chronic kidney disease",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 75,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__none__00",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 80,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__none__01",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 51,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__none__02",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 69,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__none__03",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 41,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__none__04",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 69,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__one_or_more__00",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 41,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__one_or_more__01",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 58,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__one_or_more__02",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 81,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__one_or_more__03",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 42,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "chronic_kidney_disease__high__one_or_more__04",
+    "condition": "chronic kidney disease",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 65,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__low__none__00",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 55,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__none__01",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 40,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__none__02",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 43,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__none__03",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 45,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__none__04",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 52,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__one_or_more__00",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 66,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__one_or_more__01",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 63,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__one_or_more__02",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 64,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__one_or_more__03",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 81,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__low__one_or_more__04",
+    "condition": "type 2 diabetes",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 45,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "type_2_diabetes__high__none__00",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 50,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__none__01",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 59,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__none__02",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 58,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__none__03",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 46,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__none__04",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 77,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__one_or_more__00",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 45,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__one_or_more__01",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 74,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__one_or_more__02",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 70,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__one_or_more__03",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 44,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "type_2_diabetes__high__one_or_more__04",
+    "condition": "type 2 diabetes",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 82,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__low__none__00",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 68,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__none__01",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 84,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__none__02",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 55,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__none__03",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 52,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__none__04",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 53,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__one_or_more__00",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 47,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__one_or_more__01",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 73,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__one_or_more__02",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 65,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__one_or_more__03",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 84,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__low__one_or_more__04",
+    "condition": "hypothyroidism",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 61,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hypothyroidism__high__none__00",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 58,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__none__01",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 54,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__none__02",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 83,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__none__03",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 63,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__none__04",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 65,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__one_or_more__00",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 58,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__one_or_more__01",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 79,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__one_or_more__02",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 63,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__one_or_more__03",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 76,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hypothyroidism__high__one_or_more__04",
+    "condition": "hypothyroidism",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 46,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__low__none__00",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 56,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__none__01",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 81,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__none__02",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 42,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__none__03",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 40,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__none__04",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "none",
+    "age": 85,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__one_or_more__00",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 63,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__one_or_more__01",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 56,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__one_or_more__02",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 74,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__one_or_more__03",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 65,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__low__one_or_more__04",
+    "condition": "hepatitis",
+    "health_literacy": "low",
+    "comorbidities": "one_or_more",
+    "age": 68,
+    "target_grade": 6
+  },
+  {
+    "persona_id": "hepatitis__high__none__00",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 65,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__none__01",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 70,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__none__02",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 53,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__none__03",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 65,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__none__04",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "none",
+    "age": 81,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__one_or_more__00",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 65,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__one_or_more__01",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 67,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__one_or_more__02",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 83,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__one_or_more__03",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 51,
+    "target_grade": 12
+  },
+  {
+    "persona_id": "hepatitis__high__one_or_more__04",
+    "condition": "hepatitis",
+    "health_literacy": "high",
+    "comorbidities": "one_or_more",
+    "age": 50,
+    "target_grade": 12
+  }
+]
