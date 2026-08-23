@@ -1,6 +1,6 @@
 # Profile-conditioned RAG for patient-facing health information
 
-The code and analysis behind my MSc dissertation (KF7029, Northumbria University).
+The code and analysis behind my MSc dissertation 
 
 The study is a 2×2 ablation. Does conditioning a retrieval-augmented pipeline on a
 patient profile actually improve how well the generated text matches the reader's
